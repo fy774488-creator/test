@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,600;0,700;0,800;1,700&amp;family=Manrope:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-background": "#1b1b1e", "surface-container-lowest": "#ffffff", "on-secondary-container": "#fffbff", "on-primary-fixed": "#241a00", "surface-dim": "#dcd9dd", "secondary-fixed-dim": "#ffb4a5", "error": "#ba1a1a", "surface-container": "#f0edf1", "tertiary-container": "#fbc14b", "on-primary-fixed-variant": "#584400", "on-error": "#ffffff", "surface-container-high": "#eae7eb", "surface-container-highest": "#e4e1e6", "on-tertiary-fixed-variant": "#5d4200", "on-tertiary-fixed": "#271900", "tertiary-fixed-dim": "#f7bd48", "on-surface-variant": "#4e4632", "tertiary": "#7b5800", "on-error-container": "#93000a", "on-tertiary-container": "#6f4f00", "on-surface": "#1b1b1e", "surface-bright": "#fbf8fc", "inverse-primary": "#f1c100", "inverse-on-surface": "#f3f0f4", "secondary-container": "#e02b08", "on-tertiary": "#ffffff", "primary-fixed": "#ffe08b", "on-secondary-fixed-variant": "#8e1400", "inverse-surface": "#303033", "surface-tint": "#745b00", "surface-variant": "#e4e1e6", "on-secondary-fixed": "#3e0400", "error-container": "#ffdad6", "secondary-fixed": "#ffdad3", "secondary": "#b51c00", "primary-container": "#f5c400", "surface-container-low": "#f6f2f7", "on-secondary": "#ffffff", "outline": "#807660", "on-primary-container": "#685200", "on-primary": "#ffffff", "primary-fixed-dim": "#f1c100", "tertiary-fixed": "#ffdea6", "primary": "#745b00", "surface": "#fbf8fc", "outline-variant": "#d1c5ab", "background": "#fbf8fc" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xl": "2.5rem", "margin": "3rem", "gutter": "1.5rem", "space-sm": "0.5rem", "margin-mobile": "1.25rem", "space-2xl": "4rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "gutter-mobile": "1rem", "space-md": "1rem" }, "fontFamily": { "body-lg": [ "Manrope" ], "headline-lg-mobile": [ "Epilogue" ], "headline-md": [ "Epilogue" ], "label-lg": [ "Space Grotesk" ], "label-md": [ "Space Grotesk" ], "label-sm": [ "Space Grotesk" ], "body-sm": [ "Manrope" ], "headline-lg": [ "Epilogue" ], "display": [ "Epilogue" ], "body-md": [ "Manrope" ], "display-mobile": [ "Epilogue" ], "headline-sm": [ "Epilogue" ] }, "fontSize": { "body-lg": [ "18px", { "lineHeight": "28px", "fontWeight": "400" } ], "headline-lg-mobile": [ "28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "headline-md": [ "28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "label-lg": [ "14px", { "lineHeight": "18px", "letterSpacing": "0.06em", "fontWeight": "700" } ], "label-md": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" } ], "label-sm": [ "10px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "600" } ], "body-sm": [ "13px", { "lineHeight": "20px", "fontWeight": "400" } ], "headline-lg": [ "40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "display": [ "56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "800" } ], "body-md": [ "15px", { "lineHeight": "24px", "fontWeight": "400" } ], "display-mobile": [ "36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" } ], "headline-sm": [ "20px", { "lineHeight": "28px", "fontWeight": "600" } ] } } } };</script></head><body class="bg-background font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(24,24,27,0.05)]"><div class="h-20 w-full px-margin flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-md shrink-0"><img alt="Lay's Blog Wordmark Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrA6ta-7jSalt65-m9hRj0C_wvgB9rBCsBiRA2cNxy5SAdXfqIKkfSCQcR_QAEizNM-HQxiEncrnZ4qq1dYuohTcfRQN76x71TcxGk-ofEvayGMDIM5zNTm8TIYPiN-dkVNMeYeI77EgqthWzKPh3VdOWqPNopvErfUp-sJ-lORxzM8DGWz3-inauMnrctUuZHDYj9KSz8Rc5TNathWQh8SAjjQpO-R1cgy24czn5OeF_A"/><div class="hidden xl:flex flex-col"><span class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface font-bold">The Daily Crunch</span><span class="font-label-sm text-label-sm tracking-widest uppercase text-outline">Lay's Flavor Journal</span></div></div><nav class="hidden lg:flex items-center gap-space-lg" data-active-classes="text-secondary font-bold after:w-full"><a aria-current="page" class="uppercase transition-colors py-space-xs relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:h-0.5 after:bg-secondary after:transition-all text-secondary font-bold after:w-full" data-path="latest-stories" href="#">Latest Stories</a><a class="font-label-lg text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors py-space-xs relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-secondary after:transition-all hover:after:w-full" data-path="flavor-vault" href="#">Flavor Vault</a><a class="font-label-lg text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors py-space-xs relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-secondary after:transition-all hover:after:w-full" data-path="crunch-reviews" href="#">Crunch Reviews</a><a class="font-label-lg text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors py-space-xs relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-secondary after:transition-all hover:after:w-full" data-path="snack-science" href="#">Snack Science</a><a class="font-label-lg text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors py-space-xs relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-secondary after:transition-all hover:after:w-full" data-path="recipes-and-dips" href="#">Recipes &amp; Dips</a><a class="font-label-lg text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors py-space-xs relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-secondary after:transition-all hover:after:w-full" data-path="fan-creations" href="#">Fan Creations</a></nav><div class="flex items-center gap-space-md shrink-0"><div class="hidden md:flex items-center relative w-48 xl:w-60"><span class="material-symbols-outlined absolute left-3 text-outline text-lg pointer-events-none">search</span><input class="w-full h-10 pl-9 pr-3 rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary-container focus:bg-surface-container-lowest transition-all" placeholder="Search flavors &amp; stories..." type="search"/></div><button class="px-space-md py-space-xs rounded-full bg-secondary text-on-secondary font-label-md text-label-md uppercase tracking-wider shadow-[0_4px_12px_rgba(181,28,0,0.25)] hover:bg-secondary-container hover:text-on-secondary-container active:scale-95 transition-all" type="button">Subscribe</button><div class="relative flex items-center pl-space-xs cursor-pointer"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary-container/60 hover:ring-primary transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHnpS8VxVK3HWUQZIhaAR3E0MCEGVwGbbyToqvikNTALe6vtGMLeHkLBg1icnDpRQ9tAe9KRQpp6OTHL-79e9ud5_0ElZisDS54dw-mSdSeXc_a1mUp_YPmS2sU-NQ1nGnyo1Pz8iKqo6tjDVwJUYTDccFqhJ2Fk2LxhAvzO1EgYAVhmonZQCD3SK1vazO_9c58cbIRxAaq6MTdS7v2x38PbqLTnq9rbfFu2afDqhx"/></div></div></div></header><main class="w-full pt-20 bg-background min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Reading Progress Indicator -->
+<div class="sticky top-20 z-40 w-full bg-surface-container-high h-1">
+<div class="h-full bg-secondary transition-all duration-150 w-0" id="readProgress"></div>
+</div>
+<div class="max-w-[1280px] w-full mx-auto px-margin-mobile md:px-margin pt-space-lg pb-space-2xl">
+<!-- Breadcrumb & Tag Ribbon -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pb-space-md">
+<div class="flex items-center gap-2">
+<a class="font-label-md text-label-md uppercase tracking-wider text-outline hover:text-secondary transition-colors" href="#">Archive</a>
+<span class="text-outline text-xs">•</span>
+<a class="font-label-md text-label-md uppercase tracking-wider text-outline hover:text-secondary transition-colors" href="#">Culinary Science</a>
+<span class="text-outline text-xs">•</span>
+<span class="font-label-md text-label-md uppercase tracking-wider text-secondary font-bold">Deep Dive</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase tracking-widest font-bold shadow-sm">
+<span class="material-symbols-outlined text-[14px]">local_fire_department</span>
+          Flavor Vault Edition
+        </span>
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm tracking-wider">
+          6 Min Read
+        </span>
+</div>
+</div>
+<!-- Editorial Lead Header -->
+<header class="max-w-4xl space-y-space-md pb-space-lg">
+<h1 class="font-headline-lg md:font-display text-headline-lg md:text-display text-on-surface tracking-tight leading-[1.08] font-black">
+        The Golden Crunch: Decoding the 90-Year Culinary Science Behind Lay's Classic Potato Crisp
+      </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+        From farm-contracted proprietary Norchip tubers to the exact micro-second oil immersion that delivers the iconic acoustic shatter crisp. We step inside the Windsor Locks test laboratories.
+      </p>
+<!-- Author Byline & Social Bar -->
+<div class="flex flex-wrap items-center justify-between gap-space-md pt-space-xs">
+<div class="flex items-center gap-space-md">
+<img alt="Elena Vance, Senior Food Editor" class="w-12 h-12 rounded-full object-cover shadow-sm ring-2 ring-primary-container" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHnpS8VxVK3HWUQZIhaAR3E0MCEGVwGbbyToqvikNTALe6vtGMLeHkLBg1icnDpRQ9tAe9KRQpp6OTHL-79e9ud5_0ElZisDS54dw-mSdSeXc_a1mUp_YPmS2sU-NQ1nGnyo1Pz8iKqo6tjDVwJUYTDccFqhJ2Fk2LxhAvzO1EgYAVhmonZQCD3SK1vazO_9c58cbIRxAaq6MTdS7v2x38PbqLTnq9rbfFu2afDqhx"/>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-[16px] leading-tight font-bold text-on-surface">Elena Vance</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed text-[10px] font-label-sm uppercase tracking-wider">Staff Writer</span>
+</div>
+<span class="font-body-sm text-body-sm text-outline">Published October 24, 2024 • Updated 3 hours ago</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="p-2.5 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface-variant transition-all active:scale-90" id="bookmarkBtn" title="Bookmark this article">
+<span class="material-symbols-outlined text-xl">bookmark_border</span>
+</button>
+<button class="p-2.5 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface-variant transition-all active:scale-90" id="copyLinkBtn" title="Copy shareable link">
+<span class="material-symbols-outlined text-xl">share</span>
+</button>
+<div class="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant text-body-sm font-body-sm">
+<span class="material-symbols-outlined text-base text-secondary">visibility</span>
+<span class="font-bold text-on-surface">18.4K</span> reads
+          </div>
+</div>
+</div>
+</header>
+<!-- Hero Image Canvas with Rich Editorial Floating Note -->
+<div class="relative w-full rounded-2xl overflow-hidden shadow-xl mb-space-2xl bg-surface-container">
+<img class="w-full h-[360px] md:h-[540px] object-cover" data-alt="Dramatic close-up photograph of golden, artisanal Lay's potato chips mid-air cascading into a rustic ceramic bowl set on a warm weathered farmhouse table, surrounded by coarse sea salt crystals and fresh rosemary sprigs, backlit with soft morning sunlight evoking warmth and irresistible crunchiness." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw4qXFpbNZ5gcP7nawwwZLIhoqpNpXO-5XR6bTilTGq9lTKfpBDWvHBANwZso8shXYsSIThtpXYXg82faNIZnM7o2tF7U4PIeR_0R4CVqKE5NDCmCzKDapp_NH5TXEiSar9FFSwuq6JJnONyrp5YRSC7hX3WQit_9RS_IQ1K1Z1H4WxiTTk79_3gAG-KKaoGHUEo1ZLJe0nHPeDJZSXOqknbCNnujQ64uBl2WHgiZA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/70 via-transparent to-transparent pointer-events-none"></div>
+<!-- Photo Caption Plaque -->
+<div class="absolute bottom-4 left-4 right-4 md:bottom-6 md:left-6 md:right-auto md:max-w-xl backdrop-blur-md bg-surface/90 p-4 rounded-xl shadow-md">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary shrink-0 text-lg">science</span>
+<div>
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">High-Speed Stroboscopic Capture • 1/8000s</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-snug">
+              Micro-air pockets expand upon high-heat vegetable oil contact, producing the delicate acoustic brittle threshold (5.8 kHz) that registers neurologically as supreme freshness.
+            </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Editorial Layout: 8 cols Body / 4 cols Sticky Sidebar -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Primary Editorial Column (8 Cols) -->
+<article class="lg:col-span-8 space-y-space-xl">
+<!-- Intro Paragraph with Classic Editorial Dropcap -->
+<div class="space-y-space-md text-on-surface">
+<p class="font-body-lg text-body-lg leading-relaxed text-on-surface">
+<span class="float-left text-[68px] leading-[0.8] font-display font-extrabold text-secondary mr-3 mt-1 uppercase select-none">T</span>
+            here is an exact acoustic pitch—somewhere tuned mathematically between 5.2 and 6.8 kilohertz—that the human cochlea instinctively decodes as pure crispiness. Long before flavor compounds touch the papillae of your tongue, your inner ear registers the inaugural snap of a potato chip. It is a sonic promise of dryness, fresh vegetable fat, and crystalline sodium chloride.
+          </p>
+<p class="font-body-lg text-body-lg leading-relaxed text-on-surface-variant">
+            At Lay’s Global Sensory &amp; Analytical Sciences laboratory, this crunch is not left to chance. Every harvest of potatoes undergoes specific gravity calibration, sugar-level optical sorting, and ultra-high-precision circular slicing. The objective? To craft a chip that yields with an effortless shatter, releasing aromatic notes perfected over nine decades of American snacking legacy.
+          </p>
+</div>
+<!-- Section 1: The Three Pillars -->
+<section class="space-y-space-md">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-label-sm font-label-sm uppercase tracking-widest font-bold">
+            Laboratory Insights
+          </div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-black tracking-tight">
+            The Three Pillars of Crunch: Starch, Slice Thickness &amp; Thermal Shock
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Unlike run-of-the-mill table potatoes, chipping potatoes are agricultural anomalies. They are bred specifically for elevated solid content and minuscule reducing sugar levels—preventing the maillard browning from turning golden crisps into bitter dark discs.
+          </p>
+<!-- 3-Pillar Data Callouts -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-sm pt-space-xs">
+<div class="p-space-md rounded-xl bg-surface-container-low shadow-sm space-y-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Pillar 01</span>
+<h3 class="font-headline-sm text-[18px] font-bold text-on-surface">1.27 Millimeters</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug">The micro-toleranced blade depth calibrated to ensure rapid water vapor evacuation without structural collapse.</p>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low shadow-sm space-y-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Pillar 02</span>
+<h3 class="font-headline-sm text-[18px] font-bold text-on-surface">365°F Flash Cook</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug">Proprietary oil blend bath inducing instant cellular thermal shock, trapping microscopic carbonation domes.</p>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low shadow-sm space-y-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Pillar 03</span>
+<h3 class="font-headline-sm text-[18px] font-bold text-on-surface">45-Micron Salt</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug">Micro-pulverized salt crystals engineered to adhere electrostatic-style across the curved chip topography.</p>
+</div>
+</div>
+<!-- Editorial Pull Quote -->
+<div class="my-space-lg p-space-lg bg-surface-container rounded-2xl relative overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-2 bg-secondary"></div>
+<p class="font-headline-md text-headline-md italic font-extrabold text-on-surface leading-tight">
+              “A great potato chip isn’t simply baked or fried; it is an engineered acoustic instrument crafted from earth, water, and heat.”
+            </p>
+<div class="mt-space-sm flex items-center gap-2">
+<span class="w-6 h-0.5 bg-primary-container"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-bold">Dr. Marcus Vance, Chief Agronomist</span>
+</div>
+</div>
+</section>
+<!-- Interactive Flavor Matrix Card -->
+<section class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-md space-y-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pb-space-xs">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Sensory Lab Matrix</span>
+<h3 class="font-headline-md text-headline-md font-bold text-on-surface">Variant Performance Index</h3>
+</div>
+<span class="px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold uppercase">
+              Interactive Test Bench
+            </span>
+</div>
+<!-- Dynamic Tabs -->
+<div class="flex items-center gap-2 overflow-x-auto pb-1" id="matrixTabGroup">
+<button class="matrix-tab px-4 py-2 rounded-full font-label-sm text-label-sm uppercase font-bold tracking-wider transition-all bg-secondary text-on-secondary shadow-sm" id="tab-classic" onclick="switchMatrix('classic')">
+              Classic Salted
+            </button>
+<button class="matrix-tab px-4 py-2 rounded-full font-label-sm text-label-sm uppercase font-bold tracking-wider transition-all bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest" id="tab-wavy" onclick="switchMatrix('wavy')">
+              Wavy Hickory BBQ
+            </button>
+<button class="matrix-tab px-4 py-2 rounded-full font-label-sm text-label-sm uppercase font-bold tracking-wider transition-all bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest" id="tab-kettle" onclick="switchMatrix('kettle')">
+              Kettle Cooked Jalapeño
+            </button>
+</div>
+<!-- Matrix Content Panels -->
+<div class="pt-space-xs space-y-space-md" id="matrix-display">
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm">
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Crunch Index</span>
+<div class="mt-2 flex items-baseline gap-1">
+<span class="font-headline-lg text-headline-lg font-black text-secondary" id="matrix-crunch">9.4</span>
+<span class="font-label-md text-label-md text-outline">/10</span>
+</div>
+<div class="w-full bg-surface-container-highest h-2 rounded-full mt-2 overflow-hidden">
+<div class="bg-secondary h-full rounded-full transition-all duration-300 w-[94%]" id="bar-crunch"></div>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Dip Retention Load</span>
+<div class="mt-2 flex items-baseline gap-1">
+<span class="font-headline-lg text-headline-lg font-black text-primary" id="matrix-dip">7.2</span>
+<span class="font-label-md text-label-md text-outline">/10</span>
+</div>
+<div class="w-full bg-surface-container-highest h-2 rounded-full mt-2 overflow-hidden">
+<div class="bg-primary h-full rounded-full transition-all duration-300 w-[72%]" id="bar-dip"></div>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Flavor Linger</span>
+<div class="mt-2 flex items-baseline gap-1">
+<span class="font-headline-lg text-headline-lg font-black text-on-surface" id="matrix-linger">8.8</span>
+<span class="font-label-md text-label-md text-outline">/10</span>
+</div>
+<div class="w-full bg-surface-container-highest h-2 rounded-full mt-2 overflow-hidden">
+<div class="bg-on-surface h-full rounded-full transition-all duration-300 w-[88%]" id="bar-linger"></div>
+</div>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-2xl">verified</span>
+<div>
+<h4 class="font-headline-sm text-[16px] font-bold text-on-surface" id="matrix-verdict-title">The Standard Benchmark</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="matrix-verdict-desc">Rapid acoustic release with clean potato finish. Highly optimized for solo grazing.</p>
+</div>
+</div>
+<span class="hidden sm:inline-block px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm font-semibold uppercase" id="matrix-recom">
+                Zero Dip Sag
+              </span>
+</div>
+</div>
+</section>
+<!-- Inline Media Feature: Recipe Blueprint -->
+<section class="space-y-space-md">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed text-label-sm font-label-sm uppercase tracking-widest font-bold">
+            Culinary Pairing
+          </div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-black tracking-tight">
+            The Perfect Pair: Why Wavy Lay's and Slow-Caramelized French Onion Dip Reign Supreme
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            The architecture of the chip dictates its culinary soulmate. While Classic cuts offer quick dissolving gratification, the structural ridges of Wavy cuts act as micro-cantilevers designed to withstand heavy viscous dairy bases without mid-scoop breakage.
+          </p>
+<!-- Dip Feature Card -->
+<div class="rounded-2xl overflow-hidden shadow-lg bg-surface-container-lowest">
+<div class="relative w-full h-[320px] md:h-[400px]">
+<img class="w-full h-full object-cover" data-alt="Sensory close-up of a hand dipping a golden ridged Wavy potato chip into a rustic speckled ceramic bowl filled with thick, creamy caramelized French onion dip with visible browned shallots and freshly snipped chives, resting on a dark walnut cutting board." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5aULZvU_WsN_Y7NGRSpLlWGLYIjhg8noz4UyXoi8uKQ0xNm7xURY18bNqp8VuMINY-LBAO4CSM7dK85lsEbTzDt8HolxhukKBsCT_I9trVNCmmHGS7f1Owcyu7WlKd-UaO37b1f1EyLXVpTO9xsF55FPOWFblKJyJv8LGJQZJV3p1Mr_lBVyBLXL0IS7esobBRnVY6objo2O36-lr2pb_C8Q81e9a8x6rd_GZAZBR"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="px-3 py-1 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm font-bold uppercase shadow-sm">
+                  Official Kitchen Recipe
+                </span>
+<span class="px-3 py-1 rounded-full bg-surface/90 backdrop-blur-md text-on-surface font-label-sm text-label-sm font-bold uppercase shadow-sm">
+                  15 Min Prep
+                </span>
+</div>
+</div>
+<div class="p-space-lg space-y-space-md">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm pb-space-sm border-b border-outline-variant/30">
+<div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">Triple-Allspice Smoked Onion &amp; Chive Crema</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Formulated explicitly for ridge-to-surface sauce saturation.</p>
+</div>
+<button class="self-start md:self-auto px-4 py-2 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-bold uppercase hover:bg-primary hover:text-on-primary transition-all" onclick="toggleRecipeDetails()">
+<span id="recipeToggleText">View Ingredients</span>
+</button>
+</div>
+<!-- Collapsible Recipe Content -->
+<div class="hidden space-y-space-md pt-space-xs" id="recipeDropdown">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="space-y-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Components</span>
+<ul class="space-y-1 font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 2 large Vidalia onions, slow butter-braised 45 min</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 1 cup cultured crème fraîche</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 1/2 cup organic mayonnaise</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 1 tsp applewood smoked sea salt</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 2 tbsp fresh minced chives &amp; cracked pepper</li>
+</ul>
+</div>
+<div class="space-y-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">The Science of Viscosity</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                      Wavy ridges create high-friction micro-channels. When entering cold dairy, the ridged wave pockets hold up to 4.2 grams of dip per scoop without catastrophic chip failure, providing an ideal 60/40 chip-to-allium flavor ratio.
+                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Global Flavors Odyssey -->
+<section class="space-y-space-md">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant text-label-sm font-label-sm uppercase tracking-widest font-bold">
+            World Pantry
+          </div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-black tracking-tight">
+            Global Odyssey: Unusual Regional Flavors Shaping the International Snack Zeitgeist
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Travel into any convenience store across Bangkok, Tokyo, Madrid, or London, and the golden Lay’s ribbon logo shifts from familiar comfort to audacious regional canvas. What appears exotic to one hemisphere is an ingrained childhood staple to another.
+          </p>
+<!-- Global Spread Photo with Visual Captioning -->
+<div class="rounded-2xl overflow-hidden shadow-lg bg-surface-container-low">
+<img class="w-full h-[340px] md:h-[420px] object-cover" data-alt="Vibrant top-down styled editorial still-life featuring an eclectic array of international potato chip bags including Lay's Hot Chili Squid, British Prawn Cocktail, Spanish Black Truffle, and Mexican spicy snack varieties arranged across a rustic wooden table with fresh limes, chili powder mounds, and toasted spices." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2tUGOKetZqKCo8jzn_mjVpv6wIaFLma9GyfwEmUvFfVBE-XaW1AWY1HHrh9mgZrHDf7zMWoSCdrZf0C2ogzPmFifJq6yyO3gc54InRXkQRX3XfdZZUKU-RTIVbfWKb5oC4ruYtqwyN5GFOXtlkMPxGCpVkDF5EhkK7WT5Ji9bryQfqhCww-awfDPlpPtsxZZJGTeWkWIyqKrFT1wUv2_2ViwHH8cqLIqz2pDmY4JQ"/>
+<div class="p-space-md grid grid-cols-1 sm:grid-cols-3 gap-space-sm bg-surface-container-lowest">
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase">Thailand • Bangkok</span>
+<h4 class="font-headline-sm text-[16px] font-bold text-on-surface">Hot Chili Squid</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug">Wok-charred squid essence with smoky roasted bird's-eye chili flakes.</p>
+</div>
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase">United Kingdom • London</span>
+<h4 class="font-headline-sm text-[16px] font-bold text-on-surface">Prawn Cocktail</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug">Sweet Marie Rose tomato zest with assertive malt vinegar snap.</p>
+</div>
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase">Spain • Barcelona</span>
+<h4 class="font-headline-sm text-[16px] font-bold text-on-surface">Black Summer Truffle</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug">Earthbound subterranean fungus paired with sun-pressed olive oil.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Tasting Scorecard Rating Widget -->
+<section class="p-space-lg rounded-2xl bg-surface-container shadow-md space-y-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">The Daily Crunch Scorecard</span>
+<h3 class="font-headline-md text-headline-md font-bold text-on-surface">Lay's Classic Benchmark Review</h3>
+</div>
+<div class="flex items-center gap-2 self-start sm:self-auto bg-surface-container-lowest px-3 py-1.5 rounded-full shadow-sm">
+<span class="material-symbols-outlined text-primary-container text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-headline-sm text-[18px] font-bold text-on-surface">4.9</span>
+<span class="font-body-sm text-body-sm text-outline">/ 5.0 Global</span>
+</div>
+</div>
+<!-- Sensory Meters -->
+<div class="space-y-space-sm pt-space-xs">
+<div class="space-y-1">
+<div class="flex justify-between font-label-md text-label-md">
+<span class="font-bold text-on-surface">Flavor Balance &amp; Salinity</span>
+<span class="font-bold text-secondary">4.9 / 5.0</span>
+</div>
+<div class="w-full bg-surface-container-highest h-2.5 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full w-[98%]"></div>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between font-label-md text-label-md">
+<span class="font-bold text-on-surface">Acoustic Texture &amp; Snap</span>
+<span class="font-bold text-primary">5.0 / 5.0</span>
+</div>
+<div class="w-full bg-surface-container-highest h-2.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full w-[100%]"></div>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between font-label-md text-label-md">
+<span class="font-bold text-on-surface">Clean Oil Dissolution</span>
+<span class="font-bold text-on-surface">4.8 / 5.0</span>
+</div>
+<div class="w-full bg-surface-container-highest h-2.5 rounded-full overflow-hidden">
+<div class="bg-on-surface h-full rounded-full w-[96%]"></div>
+</div>
+</div>
+</div>
+<!-- Community Voting Action Bar -->
+<div class="pt-space-sm flex flex-wrap items-center justify-between gap-space-md border-t border-outline-variant/40">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Do you agree with our culinary testing index?</span>
+<div class="flex items-center gap-space-xs">
+<button class="flex items-center gap-1.5 px-4 py-2 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold uppercase transition-all hover:bg-primary hover:text-on-primary active:scale-95 shadow-sm" id="voteAgreeBtn" onclick="voteAgreement(true)">
+<span class="material-symbols-outlined text-[16px]">thumb_up</span>
+<span id="agreeCount">Agree (1,420)</span>
+</button>
+<button class="flex items-center gap-1.5 px-4 py-2 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm font-bold uppercase transition-all hover:bg-surface-container-low active:scale-95" id="voteDisagreeBtn" onclick="voteAgreement(false)">
+<span class="material-symbols-outlined text-[16px]">thumb_down</span>
+<span id="disagreeCount">Disagree (86)</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Topic Tags Pill Strip -->
+<div class="flex flex-wrap items-center gap-2 pt-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-bold mr-1">Filed Under:</span>
+<a class="px-3 py-1 rounded-full bg-surface-container-high hover:bg-primary-container hover:text-on-primary-container transition-all text-on-surface font-label-sm text-label-sm font-semibold" href="#">#LaysClassics</a>
+<a class="px-3 py-1 rounded-full bg-surface-container-high hover:bg-primary-container hover:text-on-primary-container transition-all text-on-surface font-label-sm text-label-sm font-semibold" href="#">#SnackCulture</a>
+<a class="px-3 py-1 rounded-full bg-surface-container-high hover:bg-primary-container hover:text-on-primary-container transition-all text-on-surface font-label-sm text-label-sm font-semibold" href="#">#PotatoScience</a>
+<a class="px-3 py-1 rounded-full bg-surface-container-high hover:bg-primary-container hover:text-on-primary-container transition-all text-on-surface font-label-sm text-label-sm font-semibold" href="#">#DipRecipes</a>
+<a class="px-3 py-1 rounded-full bg-surface-container-high hover:bg-primary-container hover:text-on-primary-container transition-all text-on-surface font-label-sm text-label-sm font-semibold" href="#">#FoodEditorial</a>
+</div>
+<!-- Author Bio Card -->
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-md flex flex-col sm:flex-row items-start sm:items-center gap-space-md">
+<img alt="Elena Vance" class="w-16 h-16 rounded-full object-cover shadow-sm ring-2 ring-primary-container shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHnpS8VxVK3HWUQZIhaAR3E0MCEGVwGbbyToqvikNTALe6vtGMLeHkLBg1icnDpRQ9tAe9KRQpp6OTHL-79e9ud5_0ElZisDS54dw-mSdSeXc_a1mUp_YPmS2sU-NQ1nGnyo1Pz8iKqo6tjDVwJUYTDccFqhJ2Fk2LxhAvzO1EgYAVhmonZQCD3SK1vazO_9c58cbIRxAaq6MTdS7v2x38PbqLTnq9rbfFu2afDqhx"/>
+<div class="space-y-1 flex-1">
+<div class="flex items-center justify-between">
+<div>
+<h4 class="font-headline-sm text-headline-sm font-bold text-on-surface">Elena Vance</h4>
+<p class="font-label-sm text-label-sm uppercase text-secondary font-bold">Senior Food Editor • The Daily Crunch</p>
+</div>
+<button class="px-3 py-1.5 rounded-full bg-surface-container-high hover:bg-secondary hover:text-on-secondary transition-all font-label-sm text-label-sm uppercase font-bold">
+                Follow
+              </button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug">
+              Elena has chronicled commercial culinary engineering, snack culture, and sensory gastronomy for over a decade. Former editor at Gastronomica and author of <em>The Texture Principle</em>.
+            </p>
+</div>
+</div>
+<!-- Comments Section Header Bar -->
+<div class="p-space-md rounded-2xl bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-2xl">chat_bubble</span>
+<span class="font-headline-sm text-[18px] font-bold text-on-surface">Discussion (38 Comments)</span>
+</div>
+<button class="px-4 py-2 rounded-full bg-surface-container-highest hover:bg-primary-container hover:text-on-primary-container font-label-sm text-label-sm font-bold uppercase transition-all">
+            Join The Conversation
+          </button>
+</div>
+</article>
+<!-- Sticky Sidebar Column (4 Cols) -->
+<aside class="lg:col-span-4 space-y-space-lg lg:sticky lg:top-24">
+<!-- Flavor of the Month Drop Spotlight -->
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-md relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary-container/20 rounded-bl-full pointer-events-none"></div>
+<div class="space-y-space-sm relative">
+<div class="flex items-center justify-between">
+<span class="px-3 py-1 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm font-bold uppercase tracking-wider shadow-sm">
+                Limited Drop
+              </span>
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Vault Series #88</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-headline-sm text-headline-sm font-extrabold text-on-surface leading-tight">Cuban Mojo Sandwich Crisp</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug">
+                Roast pork aromatics, garlicky citrus mojo, sharp yellow mustard, and brined pickle finish.
+              </p>
+</div>
+<!-- Mini Flavor Radar Visual Representation -->
+<div class="p-space-sm rounded-xl bg-surface-container flex items-center justify-between">
+<div class="text-center">
+<span class="block font-label-sm text-label-sm text-outline">Zest</span>
+<span class="font-headline-sm text-[15px] font-bold text-secondary">High</span>
+</div>
+<div class="h-6 w-px bg-outline-variant/60"></div>
+<div class="text-center">
+<span class="block font-label-sm text-label-sm text-outline">Umami</span>
+<span class="font-headline-sm text-[15px] font-bold text-primary">Intense</span>
+</div>
+<div class="h-6 w-px bg-outline-variant/60"></div>
+<div class="text-center">
+<span class="block font-label-sm text-label-sm text-outline">Heat</span>
+<span class="font-headline-sm text-[15px] font-bold text-on-surface">Mild</span>
+</div>
+</div>
+<a class="w-full flex items-center justify-center gap-2 py-2.5 rounded-full bg-primary-container hover:bg-primary hover:text-on-primary text-on-primary-container font-label-md text-label-md font-bold uppercase transition-all shadow-sm" href="#">
+<span class="material-symbols-outlined text-lg">storefront</span>
+              Find In Nearby Stores
+            </a>
+</div>
+</div>
+<!-- Trending On The Crunch (Numbered List) -->
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-md space-y-space-md">
+<div class="flex items-center justify-between pb-space-xs border-b border-outline-variant/30">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-xl">trending_up</span>
+<h3 class="font-headline-sm text-[18px] font-bold text-on-surface">Trending Dispatches</h3>
+</div>
+<span class="font-label-sm text-label-sm text-outline uppercase font-bold">Live Data</span>
+</div>
+<div class="space-y-space-md">
+<!-- Item 1 -->
+<a class="group flex items-start gap-space-sm" href="#">
+<span class="font-display text-[26px] leading-none font-black text-secondary/30 group-hover:text-secondary transition-colors">01</span>
+<div class="space-y-0.5">
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed text-[9px] font-label-sm uppercase font-bold">Hot</span>
+<span class="font-label-sm text-label-sm text-outline">42.1K Views</span>
+</div>
+<h4 class="font-headline-sm text-[15px] font-bold text-on-surface group-hover:text-secondary transition-colors leading-snug">
+                  The Great Dill Pickle Renaissance: How Sour Became Supreme
+                </h4>
+</div>
+</a>
+<!-- Item 2 -->
+<a class="group flex items-start gap-space-sm" href="#">
+<span class="font-display text-[26px] leading-none font-black text-secondary/30 group-hover:text-secondary transition-colors">02</span>
+<div class="space-y-0.5">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm text-outline">28.9K Views</span>
+</div>
+<h4 class="font-headline-sm text-[15px] font-bold text-on-surface group-hover:text-secondary transition-colors leading-snug">
+                  Inside the Nitrogen Bag: The Secret Behind Zero Stale Inventory
+                </h4>
+</div>
+</a>
+<!-- Item 3 -->
+<a class="group flex items-start gap-space-sm" href="#">
+<span class="font-display text-[26px] leading-none font-black text-secondary/30 group-hover:text-secondary transition-colors">03</span>
+<div class="space-y-0.5">
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed text-[9px] font-label-sm uppercase font-bold">Recipe</span>
+<span class="font-label-sm text-label-sm text-outline">19.4K Views</span>
+</div>
+<h4 class="font-headline-sm text-[15px] font-bold text-on-surface group-hover:text-secondary transition-colors leading-snug">
+                  Crunch-Crusted Air Fryer Wings: The Salt &amp; Vinegar Method
+                </h4>
+</div>
+</a>
+<!-- Item 4 -->
+<a class="group flex items-start gap-space-sm" href="#">
+<span class="font-display text-[26px] leading-none font-black text-secondary/30 group-hover:text-secondary transition-colors">04</span>
+<div class="space-y-0.5">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm text-outline">14.8K Views</span>
+</div>
+<h4 class="font-headline-sm text-[15px] font-bold text-on-surface group-hover:text-secondary transition-colors leading-snug">
+                  The Lost Flavors of 1994: Fans Lobby to Resurrect 'Tangy Ranch'
+                </h4>
+</div>
+</a>
+</div>
+</div>
+<!-- Interactive Dip Pairing Quick Generator -->
+<div class="p-space-lg rounded-2xl bg-surface-container shadow-md space-y-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">ramen_dining</span>
+<h3 class="font-headline-sm text-[18px] font-bold text-on-surface">Dip Matchmaker</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Select your crisp texture to discover its ideal viscosity counter-weight:</p>
+<div class="grid grid-cols-3 gap-1.5 pt-space-xs">
+<button class="dip-btn py-2 px-1 rounded-xl text-center font-label-sm text-label-sm font-bold uppercase transition-all bg-secondary text-on-secondary shadow-sm" id="dipBtn-classic" onclick="pickDip('classic')">
+              Classic
+            </button>
+<button class="dip-btn py-2 px-1 rounded-xl text-center font-label-sm text-label-sm font-bold uppercase transition-all bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest" id="dipBtn-wavy" onclick="pickDip('wavy')">
+              Wavy
+            </button>
+<button class="dip-btn py-2 px-1 rounded-xl text-center font-label-sm text-label-sm font-bold uppercase transition-all bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest" id="dipBtn-kettle" onclick="pickDip('kettle')">
+              Kettle
+            </button>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-lowest mt-space-sm space-y-1" id="dipResultBox">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase">Optimal Dip Pairing:</span>
+<h4 class="font-headline-sm text-[16px] font-bold text-on-surface" id="dipResultTitle">Whipped Feta &amp; Lemon Herb</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-snug" id="dipResultDesc">Light texture avoids breaking delicate classic chips while zesty acidity amplifies salt retention.</p>
+</div>
+</div>
+<!-- Editor's Picks Cards -->
+<div class="space-y-space-sm">
+<div class="flex items-center justify-between px-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-bold">Curated By Elena</span>
+<a class="font-label-sm text-label-sm text-secondary hover:underline uppercase font-bold" href="#">All Stories →</a>
+</div>
+<div class="p-space-md rounded-2xl bg-surface-container-lowest shadow-sm flex gap-space-sm group hover:-translate-y-1 transition-all">
+<div class="w-20 h-20 rounded-xl bg-surface-container shrink-0 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Macro food photograph of thick kettle cooked potato chips sprinkled with vibrant green scallions and black cracked pepper against a warm kitchen backdrop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAt8e1gb-Z5jEVqlamaFYH_65TThEtbrSAGCpMgc11_WDfsoRjz_426QSB67Np9grVHneTt4O3INN0ngiOR_OQsJpBaOnTWgJJ2h9y7-_Her8B_iJaxiQkgTqUNdrQZSzXRa3OVfPtJpHK4O6I6rfHN9lxdnHrGV2hEZkxpZIPEyFHx7kp2khIvshuC4AxfdBIjFnC3zMbWaRYQDoy-cnagwuYJ7VJ3Sbh4WktRefHo"/>
+</div>
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase">Taste Test</span>
+<h4 class="font-headline-sm text-[14px] font-bold text-on-surface group-hover:text-secondary transition-colors leading-tight">
+                Can You Tell Batch 41 From Batch 42? A Blind Sensory Challenge
+              </h4>
+<span class="font-body-sm text-xs text-outline">4 min read</span>
+</div>
+</div>
+<div class="p-space-md rounded-2xl bg-surface-container-lowest shadow-sm flex gap-space-sm group hover:-translate-y-1 transition-all">
+<div class="w-20 h-20 rounded-xl bg-surface-container shrink-0 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Warm studio photo of an artisan wooden bowl with creamy dip and freshly prepared golden potato chips next to a small glass of iced beverage." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAnvWNmQ1sculVw_M8wKSWuPPsBAge6cHvI_VjkgZyofig0ZZoc2NBOBDffgsqkwDW6SKW03cZs4M3uMQfHVTiKT5Dz9oNg6mk9RkPfJlnyhx3sSc5JbUUknhYtVxtC4Z6J0RB8yAES3QdFbDhV4OcDYrGjrOiIQ3IHBqhi_1GjwLwLnR7baU1Z1AnmgkhxnEg2LIpk2dkQgsfOeW3uaK9xy35ufj8tErvdQn0kjLO"/>
+</div>
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-primary font-bold uppercase">Mixology</span>
+<h4 class="font-headline-sm text-[14px] font-bold text-on-surface group-hover:text-secondary transition-colors leading-tight">
+                The Aperitivo Hour: 5 Craft Cocktails Built to Contrast With Salt
+              </h4>
+<span class="font-body-sm text-xs text-outline">5 min read</span>
+</div>
+</div>
+</div>
+<!-- Crisp Golden Newsletter Subscription Box -->
+<div class="p-space-lg rounded-2xl bg-primary-container text-on-primary-container shadow-lg space-y-space-sm relative overflow-hidden">
+<div class="absolute -right-6 -bottom-6 w-28 h-28 bg-primary/10 rounded-full pointer-events-none"></div>
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm uppercase tracking-widest font-black text-on-primary-container">The Friday Drop</span>
+<h3 class="font-headline-sm text-headline-sm font-extrabold text-on-primary-container leading-tight">
+              Get The Crispiest Stories Delivered Weekly
+            </h3>
+<p class="font-body-sm text-body-sm text-on-primary-container/85 leading-snug">
+              Early alerts for limited test-kitchen flavors, exclusive recipes, and snack culture deep-dives.
+            </p>
+</div>
+<form class="space-y-2 pt-space-xs" onsubmit="handleSubscribe(event)">
+<input class="w-full h-11 px-4 rounded-xl bg-surface-container-lowest text-on-surface font-body-sm text-body-sm placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-secondary" placeholder="Enter your email" required="" type="email"/>
+<button class="w-full h-11 rounded-xl bg-secondary text-on-secondary font-label-md text-label-md font-bold uppercase tracking-wider hover:bg-secondary-container transition-all active:scale-95 shadow-sm" type="submit">
+              Subscribe Free
+            </button>
+</form>
+<p class="hidden text-xs text-center font-bold text-secondary-container pt-1" id="subFeedback">
+            Crunch on! Welcome to the society.
+          </p>
+</div>
+</aside>
+</div>
+</div>
+<!-- Interactive Logic Script -->
+<script>
+    // 1. Reading Progress Bar
+    window.addEventListener('scroll', () => {
+      const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrolled = (winScroll / height) * 100;
+      const bar = document.getElementById('readProgress');
+      if (bar) {
+        bar.style.width = scrolled + '%';
+      }
+    });
+
+    // 2. Flavor Matrix Interactive Switcher
+    const matrixData = {
+      classic: {
+        crunch: '9.4',
+        crunchWidth: '94%',
+        dip: '7.2',
+        dipWidth: '72%',
+        linger: '8.8',
+        lingerWidth: '88%',
+        title: 'The Standard Benchmark',
+        desc: 'Rapid acoustic release with clean potato finish. Highly optimized for solo grazing.',
+        recom: 'Zero Dip Sag'
+      },
+      wavy: {
+        crunch: '9.8',
+        crunchWidth: '98%',
+        dip: '10.0',
+        dipWidth: '100%',
+        linger: '9.5',
+        lingerWidth: '95%',
+        title: 'High-Viscosity Champion',
+        desc: 'Engineered ridges withstand 4.2g dip load. Exceptional crunch durability.',
+        recom: 'Max Dip Payload'
+      },
+      kettle: {
+        crunch: '10.0',
+        crunchWidth: '100%',
+        dip: '8.6',
+        dipWidth: '86%',
+        linger: '9.9',
+        lingerWidth: '99%',
+        title: 'Artisanal Thermal Snap',
+        desc: 'Extra-slow batch immersion creates deep caramelized potato sugars & dense brittle fracture.',
+        recom: 'Acoustic Leader'
+      }
+    };
+
+    function switchMatrix(type) {
+      document.querySelectorAll('.matrix-tab').forEach(tab => {
+        tab.classList.remove('bg-secondary', 'text-on-secondary', 'shadow-sm');
+        tab.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+      });
+      const activeTab = document.getElementById('tab-' + type);
+      if (activeTab) {
+        activeTab.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+        activeTab.classList.add('bg-secondary', 'text-on-secondary', 'shadow-sm');
+      }
+
+      const data = matrixData[type];
+      document.getElementById('matrix-crunch').innerText = data.crunch;
+      document.getElementById('bar-crunch').style.width = data.crunchWidth;
+      document.getElementById('matrix-dip').innerText = data.dip;
+      document.getElementById('bar-dip').style.width = data.dipWidth;
+      document.getElementById('matrix-linger').innerText = data.linger;
+      document.getElementById('bar-linger').style.width = data.lingerWidth;
+      document.getElementById('matrix-verdict-title').innerText = data.title;
+      document.getElementById('matrix-verdict-desc').innerText = data.desc;
+      document.getElementById('matrix-recom').innerText = data.recom;
+    }
+
+    // 3. Dip Matchmaker Quick Picker
+    const dipRecommendations = {
+      classic: {
+        title: 'Whipped Feta & Lemon Herb',
+        desc: 'Light airy texture avoids breaking delicate classic chips while zesty acidity amplifies natural sea salt.'
+      },
+      wavy: {
+        title: 'Caramelized French Onion & Bacon Jam',
+        desc: 'Heavy, hearty consistency designed to sit firmly into deep ridges without dripping.'
+      },
+      kettle: {
+        title: 'Smoked Queso Blanco with Roasted Poblanos',
+        desc: 'Dense, hard-snap kettle crisp cleanly cleaves thick melted cheese dips with zero breakage.'
+      }
+    };
+
+    function pickDip(type) {
+      document.querySelectorAll('.dip-btn').forEach(btn => {
+        btn.classList.remove('bg-secondary', 'text-on-secondary', 'shadow-sm');
+        btn.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+      });
+      const btn = document.getElementById('dipBtn-' + type);
+      if (btn) {
+        btn.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+        btn.classList.add('bg-secondary', 'text-on-secondary', 'shadow-sm');
+      }
+
+      const item = dipRecommendations[type];
+      document.getElementById('dipResultTitle').innerText = item.title;
+      document.getElementById('dipResultDesc').innerText = item.desc;
+    }
+
+    // 4. Collapsible Recipe Details
+    function toggleRecipeDetails() {
+      const drop = document.getElementById('recipeDropdown');
+      const text = document.getElementById('recipeToggleText');
+      if (drop.classList.contains('hidden')) {
+        drop.classList.remove('hidden');
+        text.innerText = 'Hide Ingredients';
+      } else {
+        drop.classList.add('hidden');
+        text.innerText = 'View Ingredients';
+      }
+    }
+
+    // 5. Community Scorecard Voting
+    let agreed = false;
+    let disagreed = false;
+    let agreeVal = 1420;
+    let disagreeVal = 86;
+
+    function voteAgreement(isAgree) {
+      const agreeSpan = document.getElementById('agreeCount');
+      const disagreeSpan = document.getElementById('disagreeCount');
+
+      if (isAgree && !agreed) {
+        agreeVal++;
+        agreeSpan.innerText = 'Agree (' + agreeVal.toLocaleString() + ')';
+        agreed = true;
+        document.getElementById('voteAgreeBtn').classList.add('ring-2', 'ring-secondary');
+      } else if (!isAgree && !disagreeValChecked) {
+        disagreeVal++;
+        disagreeSpan.innerText = 'Disagree (' + disagreeVal.toLocaleString() + ')';
+        disagreeValChecked = true;
+        document.getElementById('voteDisagreeBtn').classList.add('ring-2', 'ring-secondary');
+      }
+    }
+    let disagreeValChecked = false;
+
+    // 6. Bookmark and Copy Link micro-interactions
+    const bookmarkBtn = document.getElementById('bookmarkBtn');
+    if (bookmarkBtn) {
+      bookmarkBtn.addEventListener('click', () => {
+        const icon = bookmarkBtn.querySelector('.material-symbols-outlined');
+        if (icon.innerText === 'bookmark_border') {
+          icon.innerText = 'bookmark';
+          bookmarkBtn.classList.add('text-secondary');
+        } else {
+          icon.innerText = 'bookmark_border';
+          bookmarkBtn.classList.remove('text-secondary');
+        }
+      });
+    }
+
+    const copyBtn = document.getElementById('copyLinkBtn');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', () => {
+        navigator.clipboard?.writeText(window.location.href);
+        const icon = copyBtn.querySelector('.material-symbols-outlined');
+        icon.innerText = 'check';
+        setTimeout(() => {
+          icon.innerText = 'share';
+        }, 1800);
+      });
+    }
+
+    // 7. Newsletter Feedback
+    function handleSubscribe(e) {
+      e.preventDefault();
+      const fb = document.getElementById('subFeedback');
+      if (fb) {
+        fb.classList.remove('hidden');
+      }
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container text-on-surface pt-space-2xl pb-space-xl"><div class="w-full px-margin"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter pb-space-2xl"><div class="lg:col-span-4 flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><span class="font-headline-md text-headline-md font-bold tracking-tight text-on-surface">The Daily Crunch</span></div><p class="font-headline-sm text-headline-sm italic font-semibold text-secondary leading-snug max-w-sm">“Betcha Can't Eat Just One story.”</p><p class="font-body-md text-body-md text-on-surface-variant max-w-md">An independent cultural chronicle tracking crisps, culinary drops, culinary chemistry, and snack obsessions worldwide from Lay's Archives.</p></div><div class="lg:col-span-2 flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface font-bold">Explore</span><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Flavors</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Archive</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Community Submissions</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Fan Creations</a></div><div class="lg:col-span-2 flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface font-bold">Standards</span><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Nutrition &amp; Sourcing</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Editorial Guidelines</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Press</a><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Privacy Policy</a></div><div class="lg:col-span-4 flex flex-col gap-space-md"><span class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface font-bold">Join The Crunch Society</span><p class="font-body-sm text-body-sm text-on-surface-variant">Get curated batch drops, recipe blueprints, and exclusive crunch dispatches straight to your inbox.</p><form class="flex items-center gap-space-xs"><input class="flex-1 h-11 px-4 rounded-full bg-surface-container-lowest text-on-surface font-body-sm text-body-sm placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary-container" placeholder="Your email address" type="email"/><button class="h-11 px-space-md rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md uppercase tracking-wider font-bold hover:bg-primary hover:text-on-primary active:scale-95 transition-all shrink-0" type="button">Stay Crunchy</button></form><div class="flex items-center gap-space-sm pt-space-xs"><a class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant hover:bg-primary-container hover:text-on-primary-container transition-all" href="#"><span class="material-symbols-outlined text-lg">public</span></a><a class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant hover:bg-primary-container hover:text-on-primary-container transition-all" href="#"><span class="material-symbols-outlined text-lg">podcasts</span></a><a class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant hover:bg-primary-container hover:text-on-primary-container transition-all" href="#"><span class="material-symbols-outlined text-lg">rss_feed</span></a><a class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant hover:bg-primary-container hover:text-on-primary-container transition-all" href="#"><span class="material-symbols-outlined text-lg">mail</span></a></div></div></div><div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md font-body-sm text-body-sm text-on-surface-variant"><p>© 2025 Frito-Lay North America, Inc., a division of PepsiCo. All rights reserved.</p><p class="text-xs text-outline max-w-xl text-center md:text-right">All trademarks, flavor patents, and product pack designs are registered intellectual property of Frito-Lay, Inc. and PepsiCo.</p></div></div></footer></body></html>
